@@ -1,57 +1,78 @@
-<div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · joseph-job-daniel</sub></p>
+<div align="left">
+
+
 <h1>Joseph Job Daniel</h1>
-<h2>Cybersecurity Student | VAPT and Web Application Security</h2>
-<p>Cybersecurity student learning ethical hacking, VAPT and offensive security. Looking for internship and entry-level roles.</p>
-<p><strong>● Building and sharing work in public</strong></p>
 
-<p><a href="https://github.com/joseph-job-daniel">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/293903842?u=f69ceae70f0475b1a1e63ecd613d2a99d42fee1b&amp;v=4" width="180" alt="Joseph Job Daniel GitHub avatar" />
-</td>
-</tr>
-</table>
+<h3>Cybersecurity Student | VAPT | Web Application Security</h3>
+
+<p>
+Focused on ethical hacking, Vulnerability Assessment and Penetration Testing (VAPT), and offensive security. Building practical skills in web application security and penetration testing through hands-on labs, security challenges, and personal projects.
+</p>
+
+<p><strong>● Building, learning, and sharing cybersecurity work in public.</strong></p>
+
+<p>
+<a href="https://github.com/joseph-job-daniel">GitHub Profile</a>
+</p>
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
+
+## Areas of Interest
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Penetration testing · VAPT · Intern or entry level</p></td>
-<td width="33%" valign="top"><h3>Focus</h3><p>Web application security · Ethical hacking</p></td>
-<td width="33%" valign="top"><h3>Learning</h3><p>Offensive security · Red teaming</p></td>
+<td width="33%" valign="top">
+<h3>VAPT</h3>
+<p>Vulnerability assessment and penetration testing.</p>
+</td>
+<td width="33%" valign="top">
+<h3>Web Security</h3>
+<p>Web application testing and OWASP vulnerabilities.</p>
+</td>
+<td width="33%" valign="top">
+<h3>Offensive Security</h3>
+<p>Ethical hacking, network security, and red teaming.</p>
+</td>
 </tr>
 </table>
 
-<h2>Technical toolkit</h2>
+---
+
+## Technical Toolkit
 
 <table width="100%">
 <tr>
-<td width="100%" align="center"><strong>TypeScript</strong><br /><sub>Used in public code</sub></td>
+<td align="center">
+<strong>TypeScript</strong><br/>
+<sub>Used in public code</sub>
+</td>
 </tr>
 </table>
 
-<h2>Consistency signal</h2>
+---
+
+## GitHub Activity
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=joseph-job-daniel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F293903842%3Fu%3Df69ceae70f0475b1a1e63ecd613d2a99d42fee1b%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=joseph-job-daniel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F293903842%3Fu%3Df69ceae70f0475b1a1e63ecd613d2a99d42fee1b%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Joseph Job Daniel contribution activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=joseph-job-daniel&theme=github-dark&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=joseph-job-daniel&theme=github-dark&v=recruiter-heatmap-1&mode=dark" width="100%" alt="GitHub contribution activity" />
 </picture>
 </p>
 
-<hr />
+---
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk security</h2><p>Open to internships and entry-level roles in penetration testing and VAPT.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/joseph-job-daniel">GitHub</a></td>
-</tr>
-</table>
+## Opportunities
 
-<p align="center"><sub>Joseph Job Daniel · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=joseph-job-daniel">GitSkins</a></sub></p>
+Open to cybersecurity internships and entry-level opportunities in VAPT, penetration testing, and web application security.
+
+**Contact / Profile:** [GitHub – joseph-job-daniel](https://github.com/joseph-job-daniel)
+
+---
+
+<p align="center">
+<sub>Learning continuously. Building practically. Securing responsibly.</sub>
+</p>
