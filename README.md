@@ -28,15 +28,6 @@
 </tr>
 </table>
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/joseph-job-daniel/Zap">Zap</a></h3><p>Public repository.</p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/joseph-job-daniel/playwright-assessment">playwright-assessment</a></h3><p>TypeScript repository.</p></td>
-</tr>
-</table>
-
 <h2>Technical toolkit</h2>
 
 <table width="100%">
