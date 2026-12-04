@@ -1,16 +1,18 @@
-## Hi there 👋
+# Joseph Job Daniel
 
-<!--
-**joseph-job-daniel/joseph-job-daniel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Penetration Tester | VAPT and Red Teaming**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a cybersecurity student focused on offensive security: finding vulnerabilities, understanding how they are exploited, and explaining how to fix them. I'm looking for internship and entry-level penetration testing roles.
+
+## Focus Areas
+
+- Vulnerability Assessment and Penetration Testing (VAPT)
+- Web Application Security
+- Red Teaming and Ethical Hacking
+- Network Security
+
+## Also Exploring
+
+Digital forensics, incident investigation, security scripting and automation, and AI in security.
