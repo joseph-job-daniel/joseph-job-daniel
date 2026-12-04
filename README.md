@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · joseph-job-daniel</sub></p>
 <h1>Joseph Job Daniel</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Cybersecurity Student | VAPT and Web Application Security</h2>
 <p>Cybersecurity enthusiast learning ethical hacking, VAPT, and offensive security. Always curious, always learning.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
