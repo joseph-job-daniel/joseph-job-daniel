@@ -1,10 +1,10 @@
-<div align="center">
+ <div align="center">
 
 # Joseph Job Daniel
 
 ### Cybersecurity Student · VAPT · Web Application Security
 
-Building practical penetration testing skills<br />
+Building practical penetration testing skills  
 and documenting what I learn.
 
 **Open to internships and entry-level roles**
@@ -17,7 +17,7 @@ and documenting what I learn.
 
 ## About Me
 
-I'm a cybersecurity student focused on ethical hacking, Vulnerability Assessment and Penetration Testing (VAPT) and offensive security. I'm building my skills step by step and sharing my notes in public.
+I'm a cybersecurity student focused on ethical hacking, Vulnerability Assessment and Penetration Testing (VAPT), and offensive security. I'm building my skills step by step and sharing my notes in public.
 
 ## Areas of Interest
 
@@ -37,11 +37,11 @@ I'm a cybersecurity student focused on ethical hacking, Vulnerability Assessment
 
 | Notes | Topic |
 | :--- | :--- |
+| [**Set-Up-a-Kali-Linux-Lab-in-VirtualBox**](https://github.com/joseph-job-daniel/Set-Up-a-Kali-Linux-Lab-in-VirtualBox) | Setting up a Kali Linux penetration testing lab using VirtualBox |
+| [**Cybersecurity-Tools**](https://github.com/joseph-job-daniel/Cybersecurity-Tools) | Notes and practical usage of cybersecurity tools |
 | [**Linux-fundamentals**](https://github.com/joseph-job-daniel/Linux-fundamentals) | Linux concepts and commands |
 | [**dirb-notes**](https://github.com/joseph-job-daniel/dirb-notes) | Web content discovery with DIRB |
 | [**Zap**](https://github.com/joseph-job-daniel/Zap) | Web application security testing with OWASP ZAP |
-| [**playwright-assessment**](https://github.com/joseph-job-daniel/playwright-assessment) | Playwright and TypeScript |
-
 
 ## Let's Connect
 
