@@ -1,66 +1,55 @@
+<div align="center">
 
-<div align="left">
+# Joseph Job Daniel
 
-<h1>Joseph Job Daniel</h1>
+### Cybersecurity Student · VAPT · Web Application Security
 
-<h3>Cybersecurity Student | VAPT | Web Application Security</h3>
+Building practical penetration testing skills<br />
+and documenting what I learn.
 
-<p>
-Focused on ethical hacking, Vulnerability Assessment and Penetration Testing (VAPT), and offensive security. Building practical skills in web application security and penetration testing through hands-on labs, security challenges, and personal projects.
-</p>
+**Open to internships and entry-level roles**
 
-<p><strong>● Building, learning, and sharing cybersecurity work in public.</strong></p>
-
-<p>
-<a href="https://github.com/joseph-job-daniel">GitHub Profile</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/josephjobdaniel) &nbsp;|&nbsp; [Email](mailto:josephjob2003abc@gmail.com) &nbsp;|&nbsp; [GitHub](https://github.com/joseph-job-daniel)
 
 </div>
 
 ---
 
+## About Me
+
+I'm a cybersecurity student focused on ethical hacking, Vulnerability Assessment and Penetration Testing (VAPT) and offensive security. I'm building my skills step by step and sharing my notes in public.
+
 ## Areas of Interest
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-<h3>VAPT</h3>
-<p>Vulnerability assessment and penetration testing.</p>
-</td>
-<td width="33%" valign="top">
-<h3>Web Security</h3>
-<p>Web application testing and OWASP vulnerabilities.</p>
-</td>
-<td width="33%" valign="top">
-<h3>Offensive Security</h3>
-<p>Ethical hacking, network security, and red teaming.</p>
-</td>
-</tr>
-</table>
-
----
+| VAPT | Web Security | Offensive Security |
+| :---: | :---: | :---: |
+| Vulnerability assessment and penetration testing | Web application testing and OWASP vulnerabilities | Ethical hacking, network security and red teaming |
 
 ## Technical Toolkit
 
-<table width="100%">
-<tr>
-<td align="center">
-<strong>TypeScript</strong><br/>
-<sub>Used in public code</sub>
-</td>
-</tr>
-</table>
+| Domain | Skills |
+| :--- | :--- |
+| **Offensive Security** | Ethical Hacking · Penetration Testing · Red Teaming · Web Application Security |
+| **Defensive Security** | Vulnerability Assessment · Network Security · Threat Analysis · Security Operations |
+| **Automation & Tech** | AI in Security · Security Tools · Automation · Scripting |
+
+## Learning Notes
+
+| Notes | Topic |
+| :--- | :--- |
+| [**Linux-fundamentals**](https://github.com/joseph-job-daniel/Linux-fundamentals) | Linux concepts and commands |
+| [**dirb-notes**](https://github.com/joseph-job-daniel/dirb-notes) | Web content discovery with DIRB |
+| [**Zap**](https://github.com/joseph-job-daniel/Zap) | Web application security testing with OWASP ZAP |
+| [**playwright-assessment**](https://github.com/joseph-job-daniel/playwright-assessment) | Playwright and TypeScript |
+
+*Projects coming soon.*
+
+## Let's Connect
+
+I'm interested in Cybersecurity, Ethical Hacking, Penetration Testing, Security Research, Digital Forensics, Artificial Intelligence and Cybersecurity Training. Connect with me on [LinkedIn](https://www.linkedin.com/in/josephjobdaniel) or email me at [josephjob2003abc@gmail.com](mailto:josephjob2003abc@gmail.com).
 
 ---
 
-## Opportunities
-
-Open to cybersecurity internships and entry-level opportunities in VAPT, penetration testing, and web application security.
-
-**Contact / Profile:** [GitHub – joseph-job-daniel](https://github.com/joseph-job-daniel)
-
----
-
-<p align="center">
-<sub>Learning continuously. Building practically. Securing responsibly.</sub>
-</p>
+<div align="center">
+<sub>Building, learning and sharing cybersecurity work in public.</sub>
+</div>
