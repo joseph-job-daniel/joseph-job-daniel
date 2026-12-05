@@ -42,7 +42,6 @@ I'm a cybersecurity student focused on ethical hacking, Vulnerability Assessment
 | [**Zap**](https://github.com/joseph-job-daniel/Zap) | Web application security testing with OWASP ZAP |
 | [**playwright-assessment**](https://github.com/joseph-job-daniel/playwright-assessment) | Playwright and TypeScript |
 
-*Projects coming soon.*
 
 ## Let's Connect
 
