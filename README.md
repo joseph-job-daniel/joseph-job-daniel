@@ -1,7 +1,6 @@
 
 <div align="left">
 
-
 <h1>Joseph Job Daniel</h1>
 
 <h3>Cybersecurity Student | VAPT | Web Application Security</h3>
@@ -51,17 +50,6 @@ Focused on ethical hacking, Vulnerability Assessment and Penetration Testing (VA
 </td>
 </tr>
 </table>
-
----
-
-## GitHub Activity
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=joseph-job-daniel&theme=github-dark&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=joseph-job-daniel&theme=github-dark&v=recruiter-heatmap-1&mode=dark" width="100%" alt="GitHub contribution activity" />
-</picture>
-</p>
 
 ---
 
